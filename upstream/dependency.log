@@ -1,0 +1,8 @@
+Imports (including root): 12310. Project: 1185.
+Reachable project declarations: 76696
+Conjectures.Goldbach.Anon12RoughEven -> Conjectures.Goldbach.Ogp12SieveShift_aux.ssBV -> Conjectures.Goldbach.Ogp12FiPrimes_aux.prime_weighted -> Conjectures.Goldbach.Ogp12FiPrimes_aux.prime_endpoint -> Conjectures.Goldbach.Ogp12FiPrimes_aux.endpoint1 -> Conjectures.Goldbach.Ogp12FiPrimes_aux.typeI_estimate1 -> Conjectures.Goldbach.Ogp12FiPrimes_aux.typeI_axis_saving1 -> Conjectures.Goldbach.Ogp12FiPrimes_aux.axis1_discrepancy -> Conjectures.Goldbach.Ogp12FiPrimes_aux.arcMass1_estimate -> Conjectures.Goldbach.Ogp12FiPrimes_aux.typeIPrime_count_bound -> Conjectures.Goldbach.Ogp12FiWeighted_aux.typeIPrime_bound -> Conjectures.Goldbach.Ogp12FiWeighted_aux.typeIGrh -> LFunction_eq_zero_re -> New.grh
+Conjectures.Goldbach.Anon12RoughEven -> Conjectures.Goldbach.Ogp12SieveShift_aux.ss_ray
+Conjectures.Goldbach.Anon12RoughEven -> Conjectures.Goldbach.Ogp12SieveShift_aux.ss_ray -> Conjectures.Goldbach.Ogp12SieveShift_aux.ss_zeroFree -> Conjectures.Goldbach.Ogp12SieveShift_aux.ss_hecke
+Conjectures.Goldbach.Anon12RoughEven -> Conjectures.Goldbach.Ogp12SieveEven_aux.seFinal
+Not reached: Conjectures.Goldbach.Ogp12SieveEven
+Not reached: Conjectures.Goldbach.Ogp12SieveShift

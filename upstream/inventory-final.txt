@@ -1,0 +1,4 @@
+1185 Counter({'Lib': 495, 'Conjectures': 382, 'New': 306, 'Main': 1, 'Statements': 1})
+1185 compiled, missing 0 extra set()
+first missing []
+lines 767942 token hits 0 source list SHA256 6c52b4e9928f10d2ea3e9006589daeb572791d76d0f9d349b818c78068c60671

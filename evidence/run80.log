@@ -1,0 +1,27 @@
+proof a12943ee69820f720a0f977bab0fc35298652552
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Tue Dec 15 13:53:02 2026 lake build
+Tue Dec 15 13:57:22 2026 build80 status 0 seconds 259.4
+Tue Dec 15 13:57:22 2026 lake env lean Audit.lean
+Tue Dec 15 13:57:34 2026 audit80 status 0 seconds 12.3
+Rough80 902e2efbbcd379704ee865b3fdddb83ee28ad875e8e5da21fed7c892abd3bda9
+Tue Dec 15 13:57:34 2026 lake env lean -R .. -o ../out80/Rough80.olean ../Rough80.lean
+Tue Dec 15 13:57:50 2026 compileRough80 status 0 seconds 16.1
+Tue Dec 15 13:57:50 2026 lake env leanchecker --verbose Rough80
+Tue Dec 15 13:58:22 2026 replayRough80 status 0 seconds 31.6
+Families80 97fc0f2427f30aaa0a48d67e9c6f259fef53c97b1ba51b9ba20e60bda7ad563d
+Tue Dec 15 13:58:22 2026 lake env lean -R .. -o ../out80/Families80.olean ../Families80.lean
+Tue Dec 15 13:58:35 2026 compileFamilies80 status 0 seconds 13.5
+Tue Dec 15 13:58:35 2026 lake env leanchecker --verbose Families80
+Tue Dec 15 13:59:09 2026 replayFamilies80 status 0 seconds 33.5
+Tue Dec 15 13:59:09 2026 lake env leanchecker --fresh --verbose Families80
+Tue Dec 15 15:03:30 2026 fresh80 status 0 seconds 3861.8
+all checks passed

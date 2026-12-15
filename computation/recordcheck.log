@@ -1,0 +1,7 @@
+SHA256 72015dcc1726d9110f1973db5f51d9fcbb240851b63a4830df36c55a39ca3304
+blocks 11921 retained rows checked 35763
+even X 49999999999 three rows 49999999744 fewer than three 255
+with gap^2 <= X 49865207318 three rows but outside gap bound 134792426
+last unmatched 4598 last outside gap bound with three rows 99975755738
+largest retained gap 464814 at X 62545730288
+OK

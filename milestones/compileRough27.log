@@ -1,0 +1,6 @@
+'Rough27.count27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough27.plentiful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough27.rough27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough27.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough27.packed_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough27.disjoint_representations' depends on axioms: [propext, Classical.choice, Quot.sound]

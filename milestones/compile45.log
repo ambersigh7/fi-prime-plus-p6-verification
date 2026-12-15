@@ -1,0 +1,6 @@
+'Rough45.count45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough45.plentiful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough45.rough45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough45.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough45.packed_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough45.disjoint_representations' depends on axioms: [propext, Classical.choice, Quot.sound]

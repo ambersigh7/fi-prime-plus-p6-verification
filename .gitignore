@@ -1,0 +1,7 @@
+/proofs/proof/
+/checked*/
+/proofs/checked*/
+/proofs/fresh*/
+__pycache__/
+*.olean
+*.exe

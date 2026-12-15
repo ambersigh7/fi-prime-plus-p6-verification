@@ -1,0 +1,7 @@
+'independent_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.Ogp12SieveShift_aux.ss_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.Ogp12SieveEven_aux.seFinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'check_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'many_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'nonunit_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

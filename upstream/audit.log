@@ -1,0 +1,73 @@
+Conjectures.Goldbach.Anon12RoughEven :
+  have F := fun p => Nat.Prime p ∧ ∃ l m, Nat.Prime l ∧ p = l ^ 2 + m ^ 2;
+  have G := fun X n => 0 < n ∧ Squarefree n ∧ n.primeFactorsList.length ≤ 6 ∧ ∀ q ∈ n.primeFactors, X ≤ q ^ 56;
+  ∃ N, ∀ (X : ℕ), N ≤ X → Even X → ∃ p ≤ X, F p ∧ G X (X - p)
+'Conjectures.Goldbach.Anon12RoughEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Goldbach.Ogp12SieveEven :
+  have a := 1;
+  have b := 1;
+  have F := fun u v => a * u ^ 2 + b * v ^ 2;
+  have r := fun p => {v ∈ Finset.range p | F 1 v % p = 0}.card;
+  have Ψ := fun q =>
+    Filter.atTop.limUnder fun N => ∏ p ∈ Finset.Icc 2 N with Nat.Prime p ∧ ¬p ∣ q, (1 - ↑(r p) / ↑p) / (1 - 1 / ↑p);
+  have H := fun q c =>
+    if c.Coprime q then
+      Ψ q / ↑q.totient ^ 2 * ↑{z ∈ Finset.range q ×ˢ Finset.range q | z.1.Coprime q ∧ F z.1 z.2 % q = c % q}.card
+    else 0;
+  have M := fun y =>
+    (∫ (u : ℝ) in Set.Ici 2,
+        ∫ (v : ℝ),
+          have w := ↑a * u ^ 2 + ↑b * v ^ 2;
+          if 3 ≤ w ∧ w ≤ y then 1 / (Real.log u * Real.log w) else 0) /
+      2;
+  ∃ N,
+    ∀ (X : ℕ),
+      N ≤ X →
+        Even X →
+          have c := ↑X;
+          have g := fun p => if p = 2 then 0 else H p (c % ↑p).toNat / Ψ 1;
+          have S := Filter.atTop.limUnder fun m => ∏ p ∈ Finset.Icc 2 m with Nat.Prime p, (1 - g p) / (1 - 1 / ↑p);
+          let n := fun p => X - p;
+          have T :=
+            {p ∈ Finset.Icc 2 X |
+              Nat.Prime p ∧
+                (∃ u v, Nat.Prime u ∧ p = u ^ 2 + v ^ 2) ∧
+                  0 < n p ∧
+                    Squarefree (n p) ∧ (n p).primeFactorsList.length ≤ 6 ∧ ∀ q ∈ (n p).primeFactors, X ≤ q ^ 56};
+          5.27 * S * Ψ 1 * M ↑X / Real.log ↑X ≤ ↑T.card
+'Conjectures.Goldbach.Ogp12SieveEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Goldbach.Ogp12SieveShift :
+  have a := 1;
+  have b := 1;
+  have F := fun u v => a * u ^ 2 + b * v ^ 2;
+  have r := fun p => {v ∈ Finset.range p | F 1 v % p = 0}.card;
+  have Ψ := fun q =>
+    Filter.atTop.limUnder fun N => ∏ p ∈ Finset.Icc 2 N with Nat.Prime p ∧ ¬p ∣ q, (1 - ↑(r p) / ↑p) / (1 - 1 / ↑p);
+  have H := fun q c =>
+    if c.Coprime q then
+      Ψ q / ↑q.totient ^ 2 * ↑{z ∈ Finset.range q ×ˢ Finset.range q | z.1.Coprime q ∧ F z.1 z.2 % q = c % q}.card
+    else 0;
+  have M := fun y =>
+    (∫ (u : ℝ) in Set.Ici 2,
+        ∫ (v : ℝ),
+          have w := ↑a * u ^ 2 + ↑b * v ^ 2;
+          if 3 ≤ w ∧ w ≤ y then 1 / (Real.log u * Real.log w) else 0) /
+      2;
+  ∀ (h : ℤ),
+    h ≠ 0 →
+      Even h →
+        ∃ N,
+          ∀ (X : ℕ),
+            N ≤ X →
+              have c := -h;
+              have g := fun p => if p = 2 then 0 else H p (c % ↑p).toNat / Ψ 1;
+              have S := Filter.atTop.limUnder fun m => ∏ p ∈ Finset.Icc 2 m with Nat.Prime p, (1 - g p) / (1 - 1 / ↑p);
+              let n := fun p => (↑p + h).toNat;
+              have T :=
+                {p ∈ Finset.Icc 2 X |
+                  Nat.Prime p ∧
+                    (∃ u v, Nat.Prime u ∧ p = u ^ 2 + v ^ 2) ∧
+                      0 < n p ∧
+                        Squarefree (n p) ∧ (n p).primeFactorsList.length ≤ 6 ∧ ∀ q ∈ (n p).primeFactors, X ≤ q ^ 56};
+              5.27 * S * Ψ 1 * M ↑X / Real.log ↑X ≤ ↑T.card
+'Conjectures.Goldbach.Ogp12SieveShift' depends on axioms: [propext, Classical.choice, Quot.sound]

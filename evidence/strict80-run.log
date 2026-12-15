@@ -1,0 +1,59 @@
+proof a12943ee69820f720a0f977bab0fc35298652552
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+version lake env lean --version
+version 0 2.5 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Rough80 902e2efbbcd379704ee865b3fdddb83ee28ad875e8e5da21fed7c892abd3bda9
+Rough80 lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\Rough80.olean <workspace>\Rough80.lean
+Rough80 0 17.7 seconds
+'Rough80.count80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.plentiful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.rough80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Families80 97fc0f2427f30aaa0a48d67e9c6f259fef53c97b1ba51b9ba20e60bda7ad563d
+Families80 lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\Families80.olean <workspace>\Families80.lean
+Families80 0 14.3 seconds
+'Rough80.many_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+WindowMass 44218e5b6f524c98f3e155097c82f8162146241bae1a7a75bc7dfc86cbb63249
+WindowMass lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\WindowMass.olean <workspace>\WindowMass.lean
+WindowMass 0 14.0 seconds
+WindowSwitch 8fdad4d3241d309c71eb221098bb84af2f06b229f9a8d6442956e6d641e6d7dc
+WindowSwitch lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\WindowSwitch.olean <workspace>\WindowSwitch.lean
+WindowSwitch 0 13.4 seconds
+WindowSieve b1c33f279a98fb1cf9003e9ea9303fe172419e71f88007291939d527ba02fe88
+WindowSieve lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\WindowSieve.olean <workspace>\WindowSieve.lean
+WindowSieve 0 13.6 seconds
+Intervals80 f264bafeff2542b16a1de686c95e8578cca73dfc8bca752f1a2ae9578d9651d9
+Intervals80 lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\Intervals80.olean <workspace>\Intervals80.lean
+Intervals80 0 13.0 seconds
+'Rough80.Window.win_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.in_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Balanced80 dbc9137d4c3c21539f91301e2ad184f9b1b60551cf58964c3eea6086d26b84b9
+Balanced80 lake env lean -DautoImplicit=false -DwarningAsError=true -R <workspace> -o <workspace>\strict80\Balanced80.olean <workspace>\Balanced80.lean
+Balanced80 0 13.3 seconds
+'Rough80.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay-Rough80 lake env leanchecker --verbose Rough80
+replay-Rough80 0 33.0 seconds
+replay-Families80 lake env leanchecker --verbose Families80
+replay-Families80 0 33.6 seconds
+replay-WindowMass lake env leanchecker --verbose WindowMass
+replay-WindowMass 0 67.2 seconds
+replay-WindowSwitch lake env leanchecker --verbose WindowSwitch
+replay-WindowSwitch 0 69.9 seconds
+replay-WindowSieve lake env leanchecker --verbose WindowSieve
+replay-WindowSieve 0 36.1 seconds
+replay-Intervals80 lake env leanchecker --verbose Intervals80
+replay-Intervals80 0 34.3 seconds
+replay-Balanced80 lake env leanchecker --verbose Balanced80
+replay-Balanced80 0 35.0 seconds
+OK
