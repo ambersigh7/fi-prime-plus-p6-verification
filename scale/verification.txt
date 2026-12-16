@@ -1,0 +1,31 @@
+proof a12943ee69820f720a0f977bab0fc35298652552
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Upstream a12943ee69820f720a0f977bab0fc35298652552 and 9 dependency revisions checked
+version exit 0 2.3 s
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lean -DautoImplicit=false -DwarningAsError=true
+358e16202bcbae515f339df8d12793d31eeb96be879a8f494fabe1a032d52c53 LocalMass.lean
+LocalMass exit 0 12.8 s
+'Rough80.Scale.local_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d5c0c926125af801411154420da84e36dd1e576eface3cfc7c6dd781b098f0c JointWindows.lean
+JointWindows exit 0 12.0 s
+'Rough80.Scale.joint_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.Scale.Compatible.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+0df230ac74c43c62eb4ff477a3dd7ea3f3000d6745c3f43bedf32d33e452840f Response.lean
+Response exit 0 15.0 s
+'Rough80.Scale.normalized_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.Scale.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.Scale.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough80.Scale.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay-LocalMass exit 0 35.8 s
+replay-JointWindows exit 0 33.8 s
+replay-Response exit 0 33.6 s
+OK
