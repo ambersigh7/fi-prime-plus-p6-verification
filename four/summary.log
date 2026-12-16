@@ -1,0 +1,27 @@
+inclusive X 4 600000000000 even cases 299999999999
+matching blocks 71551 checked peak rows 286204
+greedy four successes 299999999553 greedy misses 446 last miss 8198
+short successes 299734563378 last greedy outside bound 301780829852
+largest fourth gap 638664 first at 482357355098
+greedy misses 5442 rescued 0
+capacity 0 candidates 0 count 6
+capacity 1 candidates 1 count 58
+capacity 2 candidates 2 count 700
+capacity 2 candidates 3 count 9
+capacity 3 candidates 3 count 4623
+capacity 3 candidates 4 count 38
+capacity 3 candidates 5 count 7
+capacity 3 candidates 6 count 1
+last misses for quotas 1 to 4 143648771762 196581389882 234740750858 301780829852
+X 301780829852 gap bound 549345 capacity capped at 4 3
+gap p ell m r
+124050 150890352901 308849 235590 150890476951
+355146 150890237353 360307 145152 150890592499
+449634 150890190109 11003 388290 150890639743
+X 482357355098 gap bound 638664 capacity capped at 4 4
+gap p ell m r
+273576 241178540761 285731 399420 241178814337
+315504 241178519797 2281 491094 241178835301
+568896 241178393101 24851 490470 241178961997
+638664 241178358217 73181 485616 241178996881
+OK
