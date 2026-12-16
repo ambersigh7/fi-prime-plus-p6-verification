@@ -44,6 +44,8 @@ $p,\ell,r$ 为素数，$m$ 为正整数。四组的 12 个素数彼此不同，�
 
 ## 复核
 
+从 GitHub 重新克隆 [7213ae7](https://github.com/ambersigh7/fi-prime-plus-p6-verification/tree/7213ae75e010a5624d3380089b713410703b73d3) 并编译两份 C 源码后，用 [resample.py](resample.py) 重跑每段首尾、八个关键点所在块和由散列选出的块。两套程序各复算 201 个块、681,782,783 个偶数，输出均与各自的归档一致。结果见 [resample.log](resample.log)。在本目录执行 `python -B resample.py PATH_TO_NEAR PATH_TO_INDEPENDENT` 可复查。
+
 从本目录执行，保留相邻的 `extension` 与 `computation`。第一条根据归档做比对和极值枚举，第二条还重算全部超界点的候选。第三条重新试除各块保留的见证并比对前三组字段，耗时较长。
 
 ```sh
