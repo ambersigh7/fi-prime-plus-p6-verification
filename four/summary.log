@@ -1,7 +1,7 @@
-inclusive X 4 600000000000 even cases 299999999999
-matching blocks 71551 checked peak rows 286204
-greedy four successes 299999999553 greedy misses 446 last miss 8198
-short successes 299734563378 last greedy outside bound 301780829852
+inclusive X 4 662000000000 even cases 330999999999
+matching blocks 78955 checked peak rows 315820
+greedy four successes 330999999553 greedy misses 446 last miss 8198
+short successes 330734563378 last greedy outside bound 301780829852
 largest fourth gap 638664 first at 482357355098
 greedy misses 5442 rescued 0
 capacity 0 candidates 0 count 6

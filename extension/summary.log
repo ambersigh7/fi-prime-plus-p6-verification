@@ -1,6 +1,6 @@
-inclusive even X 100000000002 600000000000
-blocks 59630 retained triples 59630 retained rows 178890
-checked 250000000000 three rows 250000000000 greedy short 249999999227
+inclusive even X 100000000002 662000000000
+blocks 67034 retained triples 67034 retained rows 201102
+checked 281000000000 three rows 281000000000 greedy short 280999999227
 greedy outside sqrt 773 true outside sqrt 773
 capacity (capped at 3), number of rows, count at greedy misses
 0 0 6
