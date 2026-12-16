@@ -1,0 +1,26 @@
+proof a12943ee69820f720a0f977bab0fc35298652552
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 2.5 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Stream239 6412b673f46f16d9ae99e5954d78f1c665c603515428f9eecd152d64c4562797
+Stream239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Stream239.olean <source>\Stream239.lean
+Stream239 0 13.5 seconds
+'Rough239.Stream.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Stream.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Stream.dense_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Stream.across_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Stream.cross_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Stream.two_per_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+fresh lake env leanchecker --fresh --verbose Stream239
+fresh 0 4287.2 seconds
+OK
