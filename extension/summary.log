@@ -1,0 +1,14 @@
+inclusive even X 100000000002 220000000000
+blocks 14312 retained triples 14312 retained rows 42936
+checked 60000000000 three rows 60000000000 greedy short 59999999228
+greedy outside sqrt 772 true outside sqrt 772
+capacity (capped at 3), number of rows, count at greedy misses
+0 0 6
+1 1 58
+2 2 699
+2 3 9
+last X with fewer than 1 short rows 143648771762
+last X with fewer than 2 short rows 196581389882
+last X with fewer than 3 short rows 207800023988
+max gap and first X 515424 170290258682
+OK
