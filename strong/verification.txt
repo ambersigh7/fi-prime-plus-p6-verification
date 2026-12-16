@@ -1,0 +1,76 @@
+proof a12943ee69820f720a0f977bab0fc35298652552
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 2.4 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Rough239 38aa1b9efa17ffde5ba31314921d923eb375e21c75deedcc3e7cd2514e8bd9db
+Rough239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Rough239.olean <source>\Rough239.lean
+Rough239 0 17.1 seconds
+'Rough239.count239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.plentiful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.rough239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Families239 09b6ae94821b431c09b96ac2b38a9b26f331fc77114896f2a2db6f645b8ac959
+Families239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Families239.olean <source>\Families239.lean
+Families239 0 14.2 seconds
+'Rough239.many_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+WindowMass239 601f639ccd82038121e24980ae136d024a53ef180a250c4556f2ae587a03ff2c
+WindowMass239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\WindowMass239.olean <source>\WindowMass239.lean
+WindowMass239 0 14.5 seconds
+WindowSwitch239 c8332d3b41732f90ac7b43825e7d6ce577d9b6e8c4b949d60e0a8ece8e7ebf35
+WindowSwitch239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\WindowSwitch239.olean <source>\WindowSwitch239.lean
+WindowSwitch239 0 14.2 seconds
+WindowSieve239 140f10a59cff425ecf35b6bf12ec0cc1c0b29ceec7b4d2770220f65211d9edf1
+WindowSieve239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\WindowSieve239.olean <source>\WindowSieve239.lean
+WindowSieve239 0 14.3 seconds
+Intervals239 ee3d40bb6ec4c43750232a090b8937a4ec547c9de47d0950c2bc6a68eb5cbae6
+Intervals239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Intervals239.olean <source>\Intervals239.lean
+Intervals239 0 14.3 seconds
+'Rough239.Window.win_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.in_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Balanced239 5664698991236594b208d4dee6ae669e0e2de94403b869783d8bda29d86d7679
+Balanced239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Balanced239.olean <source>\Balanced239.lean
+Balanced239 0 14.1 seconds
+'Rough239.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalMass239 fc331901ff1321137d1d8156630062af5166c30707f5c74ced7ffb330ff14dad
+LocalMass239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\LocalMass239.olean <source>\LocalMass239.lean
+LocalMass239 0 13.9 seconds
+'Rough239.Scale.local_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointWindows239 5a5e42f2e41f29a34424e30fd91591ca8ef4fe67f08a032291a5b0bb50386716
+JointWindows239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\JointWindows239.olean <source>\JointWindows239.lean
+JointWindows239 0 14.0 seconds
+'Rough239.Scale.joint_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.Compatible.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Response239 1380808ca09db5e75438516f894eecd4c4c9d0dad3fd0d772581c842106250c9
+Response239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Response239.olean <source>\Response239.lean
+Response239 0 15.3 seconds
+'Rough239.Scale.normalized_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Independence239 7688d338e260e41f9618ddec84de1c20000b4855706f48c87c8d02e7f1cdc7da
+Independence239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Independence239.olean <source>\Independence239.lean
+Independence239 0 15.1 seconds
+'Rough239.Scale.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.total_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit239 3b7619466eb671d5419f068f6b3820438829d0d2fc44b0fd48ca7fc10d5ab821
+Audit239 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Audit239.olean <source>\Audit239.lean
+Audit239 0 13.4 seconds
+'Rough239.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.normalized_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rough239.Scale.total_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+fresh lake env leanchecker --fresh --verbose Audit239
+fresh 0 4323.8 seconds
+OK
