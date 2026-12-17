@@ -1,0 +1,13 @@
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 5.4 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SplitSix efa62bad4d51ea280a29bf13234b93aa65d15852ec72216ffbf25c6bceef8d65
+SplitSix lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\SplitSix.olean <source>\SplitSix.lean
+SplitSix 0 34.6 seconds
+'Profile40.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.partition_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.split_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+fresh lake env leanchecker --fresh --verbose SplitSix
+fresh 0 6881.1 seconds
+OK

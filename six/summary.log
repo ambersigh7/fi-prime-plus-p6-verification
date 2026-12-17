@@ -1,0 +1,5 @@
+blocks 119261 even inputs 499999999999 last even 1000000000000
+quota 4 greedy misses 446 last 8198 last wide 301780829852 max gap 691416 first at 791526951482
+quota 5 greedy misses 753 last 9938 last wide 392523023168 max gap 756756 first at 700497511622
+quota 6 greedy misses 1124 last 14468 last wide 519569882432 max gap 840330 first at 941240144708
+OK

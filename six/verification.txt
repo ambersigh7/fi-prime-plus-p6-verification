@@ -1,0 +1,12 @@
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 6.1 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+BoundarySix d2c6f77e19853e55e3418860bfd7fbaca2e334b9fbb2c6ae2c06df01e710c2fe
+BoundarySix lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\BoundarySix.olean <source>\BoundarySix.lean
+BoundarySix 0 19.1 seconds
+'FISixBoundary.limit_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FISixBoundary.limit_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+fresh lake env leanchecker --fresh --verbose BoundarySix
+fresh 0 347.5 seconds
+OK

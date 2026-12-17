@@ -1,0 +1,47 @@
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 4.9 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SieveChord 9a563ad056ec73163ee0d830ae4438b846d6eb1aab10d0f2f7e1de372932b82e
+SieveChord lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\SieveChord.olean <source>\SieveChord.lean
+SieveChord 0 24.8 seconds
+'Profile40.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.f_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Profile40 e71bdccaf3c11c63fdf9388dc5124e0cc41d230b6f13ae4b5434c88eea25dea3
+Profile40 lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Profile40.olean <source>\Profile40.lean
+Profile40 0 25.1 seconds
+ProfileLevel 8cef8b86a2e922e7223197957a51996c9f33b55f89ebfea418d98d254bbe8f1d
+ProfileLevel lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileLevel.olean <source>\ProfileLevel.lean
+ProfileLevel 0 26.4 seconds
+ProfileMass c3ae80fa83855202bbd55441cbbd164726982f87256e637974e0f67618ef519c
+ProfileMass lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileMass.olean <source>\ProfileMass.lean
+ProfileMass 0 26.0 seconds
+ProfileSwitch 0f7c541b58e1eafc65dbc766b4ac200ee304c2721fedb3b4949f3ea3bb6e405f
+ProfileSwitch lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileSwitch.olean <source>\ProfileSwitch.lean
+ProfileSwitch 0 25.0 seconds
+ProfileSieve 1b9d32fb7dd2faedcf8c45e7e65d894a18f839658c637bf7a0968b4c3385610e
+ProfileSieve lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileSieve.olean <source>\ProfileSieve.lean
+ProfileSieve 0 23.5 seconds
+ProfileWin 35213a141e7d1089556b7d33c92fc7986da404a11e7b317372310d5ba8886e81
+ProfileWin lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileWin.olean <source>\ProfileWin.lean
+ProfileWin 0 21.8 seconds
+'Profile40.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.six_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.six_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.Window.profile_of_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.Window.win_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProfileFamilies ab715781d1070fcf6bd89868a3d34b8bb0ce65008855366efcec7038f8f00d05
+ProfileFamilies lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileFamilies.olean <source>\ProfileFamilies.lean
+ProfileFamilies 0 22.3 seconds
+ProfileIntervals 1a0f035e7725ebb0db48bef14924b3972961e11260a24b87102daa69a3f71617
+ProfileIntervals lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileIntervals.olean <source>\ProfileIntervals.lean
+ProfileIntervals 0 22.5 seconds
+'Profile40.all_selections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile40.in_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProfileBalanced 6f5bb51bd16b84f97d4686f70d077b8abab79d28c1563eef35d26cc8a9c22644
+ProfileBalanced lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\ProfileBalanced.olean <source>\ProfileBalanced.lean
+ProfileBalanced 0 28.1 seconds
+'Profile40.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+fresh lake env leanchecker --fresh --verbose ProfileBalanced
+fresh 0 7123.7 seconds
+OK
