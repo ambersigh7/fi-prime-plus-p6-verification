@@ -1,0 +1,28 @@
+upstream a12943ee69820f720a0f977bab0fc35298652552 dependency revisions checked 9
+version lake env lean --version
+version 0 6.5 seconds
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Capacity 48d4f48a7bdb6b09cf40cece8d1038352e2d8d68b10adef1367e6d9ea75c6ca5
+Capacity lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Capacity.olean <source>\Capacity.lean
+Capacity 0 4.6 seconds
+Certificates b4fd29f8a79a3fecbe8aafbcce960b060088b6a12f0ebef450db0f2708ca55dd
+Certificates lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Certificates.olean <source>\Certificates.lean
+Certificates 0 9.7 seconds
+'AdditiveDual.certified' depends on axioms: [propext]
+Pricing 9ac7581261e018a2e9ae2b182b5253144d6f8c085939abd9289190f49f0103f8
+Pricing lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Pricing.olean <source>\Pricing.lean
+Pricing 0 7.4 seconds
+Obstruction cdfbbd81af9c996c7e83e3109be3f696ef7fe92024a6f09bf5c13ed1c5a0d342
+Obstruction lake env lean -DautoImplicit=false -DwarningAsError=true -R <source> -o <out>\Obstruction.olean <source>\Obstruction.lean
+Obstruction 0 7.0 seconds
+'AdditiveDual.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveDual.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay-Capacity lake env leanchecker --verbose Capacity
+replay-Capacity 0 27.2 seconds
+replay-Certificates lake env leanchecker --verbose Certificates
+replay-Certificates 0 30.8 seconds
+replay-Pricing lake env leanchecker --verbose Pricing
+replay-Pricing 0 27.9 seconds
+replay-Obstruction lake env leanchecker --verbose Obstruction
+replay-Obstruction 0 27.1 seconds
+OK
